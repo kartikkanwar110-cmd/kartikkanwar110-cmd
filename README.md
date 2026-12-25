@@ -1,16 +1,14 @@
-## Hi there 👋
+# Kartik Kanwar
 
-<!--
-**kartikkanwar110-cmd/kartikkanwar110-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile.
 
-Here are some ideas to get you started:
+## Featured project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[**Focus Grove**](https://github.com/kartikkanwar110-cmd/focus-grove) —
+A study timer with a task list and a garden that grows after focus sessions. Built with JavaScript.
+
+## GitHub achievements
+
+**Pull Shark** — merged pull requests.
+
+**Quickdraw** — closed an issue within five minutes of opening it.
