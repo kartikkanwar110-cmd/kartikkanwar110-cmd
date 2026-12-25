@@ -2,10 +2,12 @@
 
 Welcome to my GitHub profile.
 
-## Featured project
+## Featured projects
 
 [**Focus Grove**](https://github.com/kartikkanwar110-cmd/focus-grove) —
 A study timer with a task list and a garden that grows after focus sessions. Built with JavaScript.
+
+[**Campus Confidential**](https://github.com/kartikkanwar110-cmd/campus-confidential) — A detective mystery game set inside a university.
 
 ## Skills
 
